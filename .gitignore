@@ -1,3 +1,7 @@
 DATOS/
 *.gz
 *.log
+.ipynb_checkpoints/
+ENTRADA/
+ARCHIVO/
+chk-point-dir/
